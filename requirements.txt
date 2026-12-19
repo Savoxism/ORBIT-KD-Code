@@ -1,0 +1,36 @@
+# The environment the paper's results were produced with (Python 3.13).
+# pyproject.toml declares the compatible ranges; these are the tested versions.
+
+# Deep learning
+torch==2.13.0
+transformers==5.15.1
+tokenizers==0.22.2
+sentencepiece==0.2.2
+safetensors==0.8.0
+huggingface-hub==1.28.0
+
+# Data and evaluation
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+tqdm==4.70.0
+
+# scripts/data/: the MS MARCO parquet shard (build_train_corpus.py) and the
+# benchmark train splits (download_eval_train_splits.py)
+pyarrow==25.0.1
+datasets==5.0.1
+
+# Optional: Weights & Biases logging (--wandb)
+wandb==0.28.2
+
+# TALAS baseline (orbit-kd talas): ASAM, the version the internal codebase ran
+pytorch-optimizer==4.1.0
+
+# Tests
+pytest==9.1.1
+
+# Optional: the native-API teachers of the appendix (NV-Embed-v2, WeMM-Embedding-9B)
+# run remote code that needs these as well.
+# einops>=0.8.2
+# qwen-vl-utils[decord]==0.0.14

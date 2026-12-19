@@ -1,0 +1,8 @@
+# The environment of the optional vLLM teacher cache (orbit-kd cache --teacher_backend vllm).
+# vLLM pins its own torch and transformers (torch 2.14, transformers 5.20), which
+# differ from requirements.txt, so it gets a virtualenv of its own: only the one-off
+# teacher pass runs there, and training reads the cache it writes from the main one.
+# Install with: pip install -r requirements-vllm.txt && pip install -e . --no-deps
+vllm==0.33.0
+pandas==3.1.0
+scipy==1.18.1

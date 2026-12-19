@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbit-kd"
+version = "0.1.0"
+description = "ORBIT-KD: distilling sentence-embedding students through a frozen spectral interface"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "torch>=2.13,<3",
+    "transformers>=5.15,<6",
+    "tokenizers>=0.22",
+    "sentencepiece>=0.2",
+    "safetensors>=0.8",
+    "huggingface-hub>=1.28",
+    "numpy>=2.5",
+    "pandas>=3.0",
+    "scipy>=1.18",
+    "scikit-learn>=1.9",
+    "tqdm>=4.70",
+    "pyarrow>=25",
+    "datasets>=5.0",
+]
+
+[project.scripts]
+orbit-kd = "orbit_kd.cli:main"
+
+[project.optional-dependencies]
+wandb = ["wandb>=0.28"]
+test = ["pytest>=9.1"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "golden: recomputes the numerics recorded in tests/golden/ (see tests/golden_cases.py)",
+]
+
+[tool.ruff.lint]
+# pyflakes only: unused imports/variables and undefined names.
+select = ["F"]

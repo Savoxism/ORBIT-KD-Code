@@ -1,0 +1,43 @@
+{
+ "configs": {
+  "orbit": {
+   "batch_size": 128,
+   "cache_batch_size": 128,
+   "cache_dir": null,
+   "cache_path": "cache/teacher_train.pt",
+   "data_dir": "data",
+   "diag_every": 50,
+   "epochs": 5,
+   "eps_norm": 1e-12,
+   "eval_every": 1,
+   "gauge_align": true,
+   "gauge_align_samples": 0,
+   "gauge_refit_every": 1,
+   "heldout_eval": false,
+   "lambda_end": 1.0,
+   "lambda_topo": 0.5,
+   "learning_rate": 7e-05,
+   "max_length": 256,
+   "min_lr": 2e-06,
+   "num_workers": 2,
+   "save_dir": "checkpoints/orbit",
+   "save_every": 1,
+   "seed": 42,
+   "student_dtype": "float32",
+   "student_model": "nreimers/MiniLMv2-L6-H384-distilled-from-BERT-Base",
+   "student_pooling": "cls",
+   "teacher_backend": "hf",
+   "teacher_dtype": "bfloat16",
+   "teacher_model": "Qwen/Qwen3-Embedding-0.6B",
+   "teacher_pooling": "last_token",
+   "topo_batch_size": 0,
+   "train_data": "data/train_set/train_15k.csv",
+   "use_wandb": false,
+   "vllm_gpu_memory_utilization": 0.9,
+   "wandb_mode": "online",
+   "wandb_project": "orbit-kd",
+   "wandb_run_name": null,
+   "warmup_ratio": 0.06
+  }
+ }
+}

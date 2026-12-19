@@ -1,0 +1,69 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checking and linters
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and local settings
+.idea/
+.vscode/
+*.swp
+
+# Environment files
+.env
+.env.*
+
+# Benchmark data rebuilt by scripts/, too large to track
+data/test_set/retrieval/
+data/cache/
+
+# Run outputs and the shared teacher embedding cache (both large)
+runs/
+cache/
+checkpoints/
+
+# macOS
+.DS_Store
+
+# coding agent
+.codex
+.claude
+.agents
+
+# LaTeX build artifacts
+ICML-ORBIT-KD/*.aux
+ICML-ORBIT-KD/*.bbl
+ICML-ORBIT-KD/*.blg
+ICML-ORBIT-KD/*.fdb_latexmk
+ICML-ORBIT-KD/*.fls
+ICML-ORBIT-KD/*.log
+ICML-ORBIT-KD/*.out
+ICML-ORBIT-KD/*.synctex.gz
